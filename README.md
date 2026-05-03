@@ -1,16 +1,50 @@
-## Hi there 👋
+Hi there 👋, I'm Rina Tiwari
 
-<!--
-**MCARina-dotcom/MCARina-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | 💻 Aspiring Web Developer | 🌱 Learning React & UI/UX  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 My Journey
+- 📚 Started with basic web pages during MCA coursework  
+- 💡 Built small projects like a Student Management System  
+- ⚛️ Currently exploring React to create dynamic apps  
+- 🎨 Developing an interest in UI/UX design & Data Visualization  
+
+---
+
+🚀 My Goals
+- 🧑‍💻 To become a Frontend Developer who builds user‑friendly web apps  
+- 🤝 To collaborate on open‑source projects and learn from the community  
+- 🎯 To secure an internship or entry‑level role where I can grow my skills  
+
+---
+
+🛠️ Skills
+- Languages: HTML, CSS, JavaScript  
+- Frameworks: React (beginner)  
+- Tools: Git, GitHub, VS Code  
+
+---
+
+📂 Featured Projects
+- 🌐 Portfolio Website – My personal showcase  
+- 📊 Student Management System – MCA mini project  
+- ⚛️ React Practice App – Learning modern frontend development  
+
+---
+
+📈 GitHub Stats
+!GitHub stats  
+!Top Languages  
+
+---
+
+🌟 Motto
+"Building skills one commit at a time"  
+
+---
+
+📫 Connect With Me
+- 💼 LinkedIn  
+- 📧 Email: tiwsririna@gmail.com  
+`
